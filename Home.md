@@ -7,3 +7,6 @@
 
 ## Languages
 * [Programming Language definition by Wikipedia](https://en.wikipedia.org/wiki/Programming_language)
+
+## Text editors
+* [Programming text editors reference](https://www.slant.co/topics/12/~programming-text-editors)
