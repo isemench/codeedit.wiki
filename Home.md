@@ -1,0 +1,6 @@
+# Information
+
+## Parsers
+[Comparison of Parser Generators by Wikipedia](https://en.wikipedia.org/wiki/Comparison_of_parser_generators)
+[Spirit Library by Boost](http://boost-spirit.com/home/)
+[C++ Lexer Toolkit Library](http://www.partow.net/programming/lexertk/index.html)
