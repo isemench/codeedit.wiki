@@ -10,3 +10,6 @@
 
 ## Text editors
 * [Programming text editors reference](https://www.slant.co/topics/12/~programming-text-editors)
+
+## Other projects
+* [ZinjaI open-source editor](http://zinjai.sourceforge.net/)
